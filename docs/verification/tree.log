@@ -1,0 +1,30 @@
+Sampled tree RSS, KiB, one-second intervals. Shared pages can be counted repeatedly.
+UTC, elapsed seconds, phase, observed tools, current KiB, phase peak KiB
+2026-12-26T09:16:32Z 0.0 late-build-or-audit lake+lean 1258580 1258580
+2026-12-26T09:16:38Z 6.01 late-build-or-audit lake 1081444 3927864
+2026-12-26T09:16:39Z 7.01 late-build-or-audit lake+lean 3803844 3927864
+2026-12-26T09:16:57Z 25.04 late-build-or-audit lake 1057368 4038988
+2026-12-26T09:16:58Z 26.04 late-build-or-audit lake+lean 3782680 4038988
+2026-12-26T09:17:08Z 36.06 late-build-or-audit lake 1082772 4038988
+2026-12-26T09:17:09Z 37.06 late-build-or-audit lake+lean 3832216 4038988
+2026-12-26T09:17:12Z 40.06 late-build-or-audit lake 1080688 4038988
+2026-12-26T09:17:13Z 41.07 late-build-or-audit lake+lean 3851284 4038988
+2026-12-26T09:17:14Z 42.07 late-build-or-audit lake 1080680 4038988
+2026-12-26T09:17:15Z 43.07 late-build-or-audit lake+lean 3817164 4038988
+2026-12-26T09:17:55Z 83.13 late-build-or-audit lake 1082784 4038988
+2026-12-26T09:17:56Z 84.14 late-build-or-audit lake+lean 3807244 4038988
+2026-12-26T09:18:35Z 123.2 late-build-or-audit lake 1070308 4046936
+2026-12-26T09:18:36Z 124.2 late-build-or-audit lake+lean 3805312 4046936
+2026-12-26T09:18:52Z 140.23 late-build-or-audit lake 1057624 4046936
+2026-12-26T09:18:53Z 141.23 late-build-or-audit lean+lean+lean 79996 4046936
+2026-12-26T09:18:55Z 143.23 late-build-or-audit lean+lean 12504180 12504180
+2026-12-26T09:18:57Z 145.23 late-build-or-audit lean 8169140 12504180
+2026-12-26T09:19:05Z 153.24 compare lake 119340 119340
+2026-12-26T09:19:06Z 154.25 compare bwrap+bwrap+lake+lake 903236 903236
+2026-12-26T09:19:10Z 158.26 compare bwrap+bwrap+lake+leanexport 3110944 3110944
+2026-12-26T09:19:18Z 166.27 compare bwrap+bwrap+lake+lake 237600 7477456
+2026-12-26T09:19:22Z 170.28 compare bwrap+bwrap+lake+leanexport 257664 7477456
+2026-12-26T09:19:44Z 192.31 compare lake 131484 7897064
+2026-12-26T09:20:04Z 212.33 compare bwrap+bwrap+con-ron+lake 1181260 7897064
+2026-12-26T09:20:19Z 227.35 compare bwrap+bwrap+lake 293580 7897064
+2026-12-26T09:22:06Z End of observed run. Sampled peaks in KiB {'late-build-or-audit': 12504180, 'compare': 7897064}

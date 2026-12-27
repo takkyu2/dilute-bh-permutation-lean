@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Dilute.named_probability",
+    "Dilute.two_names",
+    "Dilute.diffusion_examples",
+    "Dilute.B13",
+    "Dilute.stick_partition",
+    "Dilute.short_long",
+    "Dilute.distance_from_uniform",
+    "Dilute.deleting_names",
+    "Dilute.induced_uniform",
+    "Dilute.below_diffusion",
+    "Dilute.canonical_trace",
+    "Dilute.ideal_cycles",
+    "Dilute.zero_temperature",
+    "Dilute.diffusion_cycles",
+    "Dilute.K10",
+    "Dilute.K11_pair",
+    "Dilute.K11_ranked",
+    "Dilute.K12",
+    "Dilute.K12_pair",
+    "Dilute.power_example",
+    "Dilute.finite_gap",
+    "Dilute.thermal_diffusion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

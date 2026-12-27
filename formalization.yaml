@@ -1,0 +1,549 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Poisson–Dirichlet Exchange Cycles in the Dilute Three-Dimensional Bose–Hubbard Gas",
+    "description": "Consider N soft-core bosons on the three-dimensional periodic cubic torus Λ = (ℤ/ℓℤ)³ of side length ℓ = L + 3 ≥ 3 (L ∈ ℕ) with unit nearest-neighbor hopping and on-site repulsion g ≥ 0. Acting on ordered configurations X ∈ Λ^N (allowing coincident sites), the Hamiltonian is H = ∑_{i=1}^N (-Δ_i) + g ∑_{i<j} 1_{X_i = X_j}, where (-Δ) has diagonal 6 and nearest-neighbor entry -1 (so the additive constant 6N, like any chemical potential -μN at fixed N, cancels upon normalization). At inverse temperature β > 0 (and at T = 0 via the fixed-box β → ∞ limit lawAt), the canonical named permutation law p_g ∈ P(S_N) assigns to each π ∈ S_N the normalized heat trace M_g(π) / ∑_{σ ∈ S_N} M_g(σ), where M_g(π) = ∑_X [exp(-βH)]_{X, X ∘ π}; Dilute.named_probability proves positivity of the denominator, nonnegativity, normalization, and conjugacy invariance for all L, N ∈ ℕ, g ≥ 0, β > 0, Dilute.canonical_trace identifies the denominator with N! times the bosonic symmetric-sector partition function, Dilute.ideal_cycles evaluates M_0(π) as a product over all cycles (including fixed points), and Dilute.zero_temperature proves that lawAt L N g 0 equals the uniform law U_N on S_N. Building on thirteen foundational Bose–Hubbard modules adapted from cubic-bose-hubbard-bec-lean (Zenodo 10.5281/zenodo.25576090), this Lean 4.36.0 / Mathlib v4.36.0 formalization proves twenty-two targets across two dilute regimes: (1) At and beyond box diffusion time—for sequences with ℓ, N → ∞, bounded g ≥ 0 and A = gN/ℓ, density ρ = N/ℓ³ ≤ 2, and β/ℓ² ≥ b_0 > 0 (without requiring β/ℓ² to converge)—the full N-particle named law converges in total variation to the ideal Bose gas at the same ℓ, N, β (Dilute.B13), the same-cycle probability for distinct names converges to 1/2 and the ranked cycle fractions p↓ converge weakly in ℓ¹ to Poisson–Dirichlet PD(1) (Dilute.diffusion_cycles, with the GEM(1) stick-breaking construction proved in Dilute.stick_partition). Whenever β/ℓ² → b ∈ (0, ∞], the first k cycle counts and ranked fractions converge jointly to Q_{b,k} ⊗ PD(1) for every bounded continuous test on ℕ^k × ℓ¹ (Dilute.short_long), where Q_{b,k} = ⊗_{j=1}^k Poisson(ν_j(b)) with ν_j(b) = j^{-1} ∑_{z ∈ ℤ³} exp(-4π²bj|z|²) and ν_j(∞) = 1/j, and the total variation distance to uniform d_TV(p_g, U_N) converges to D_b = sup_k d_TV(Q_{b,k}, Q_{∞,k}) (Dilute.distance_from_uniform), which satisfies D_∞ = 0 and 0 < D_b ≤ 1 - exp(-∑_{j≥1} (ν_j(b) - 1/j)) < 1 for every finite b > 0 (Dilute.finite_gap); all three conclusions extend to absolute temperatures T ≥ 0 with Tℓ² bounded, allowing arbitrarily many T = 0 entries (Dilute.thermal_diffusion). An explicit finite-box bound P_2 ≥ (1/2) exp[-0.02 - 3(2.1g + 1.5A(1+A))] holds for every ℓ ≥ 16, β ≥ ℓ², g ≥ 0 (Dilute.two_names). (2) In a broader mesoscopic dilute window including strictly subdiffusive temperatures—0 < g ≤ G, 0 < ρ ≤ 2, 0 ≤ T ≤ Θgρ, healing length h = (gρ)^{-1/2} → ∞, and log ℓ = o(ρh³)—the permutation induced by first positive returns onto any fixed injection e : Fin k ↪ Fin N (proved unique by Dilute.deleting_names) converges uniformly in total variation to U_k (Dilute.K10, with uniform finite-box thresholds in Dilute.K12 and P_2 ≥ 1/4 in Dilute.K12_pair), P_2 → 1/2 uniformly over distinct pairs (Dilute.K11_pair), and p↓ ⇒ PD(1) in ℓ¹ whenever N → ∞ (Dilute.K11_ranked); the power-law sequence g = 1, N = ℓ², T = 1/ℓ witnesses β/ℓ² → 0 outside every auxiliary Growing window (Dilute.power_example). All twenty-two targets are proved using only Lean's three standard axioms and were locally verified on Linux with both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Bose–Einstein Condensation, Superfluid Stiffness, and Optical Drude Weight in the Three-Dimensional Bose–Hubbard Model",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "paper",
+      "relationship": "adapts",
+      "id": "https://doi.org/10.5281/zenodo.25576090",
+      "location": "Companion Lean 4 formalization cubic-bose-hubbard-bec-lean (Zenodo 10.5281/zenodo.25576090, 2026)",
+      "note": "Companion formalization of canonical Bose–Einstein condensation, superfluid stiffness, and optical Drude weight in the three-dimensional soft-core Bose–Hubbard model. Adapted from that library are the 13 BH/ modules: BH/Model.lean, BH/Equilibrium.lean, BH/TwoTime.lean, BH/KineticControl.lean, and BH/Sectors.lean match the upstream modules verbatim; BH/ChoicesOfPaths.lean and BH/PathTrace.lean retain the path-integral and resampling foundations; and BH/Compression.lean, BH/Insertion.lean, BH/Line.lean, BH/Packets.lean, BH/SmallBox.lean, and BH/Stopping.lean extract selected finite-volume path, walk, and local-density lemmas. All 352 Gas/ modules, Challenge.lean, and Solution.lean establishing the 22 named-permutation and Poisson–Dirichlet theorems are new to this repository."
+    },
+    {
+      "title": "Atomic Theory of the λ Transition in Helium",
+      "authors": [
+        {
+          "name": "Richard P. Feynman"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.91.1291",
+      "location": "Physical Review 91, 1291–1301 (1953)",
+      "note": "Foundational path-integral representation of the canonical Bose partition function as a sum over particle permutations and exchange cycles. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Percolation transition in the Bose gas",
+      "authors": [
+        {
+          "name": "András Sütő"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1088/0305-4470/26/18/031",
+      "location": "Journal of Physics A: Mathematical and General 26, 4689–4710 (1993)",
+      "note": "Cycle percolation and macroscopic exchange cycles in the ideal Bose gas. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Percolation transition in the Bose gas: II",
+      "authors": [
+        {
+          "name": "András Sütő"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1088/0305-4470/35/33/303",
+      "location": "Journal of Physics A: Mathematical and General 35, 6995–7002 (2002)",
+      "note": "Macroscopic cycle statistics and condensation in the ideal Bose gas. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Random discrete distributions",
+      "authors": [
+        {
+          "name": "J. F. C. Kingman"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1111/j.2517-6161.1975.tb01024.x",
+      "location": "Journal of the Royal Statistical Society: Series B (Methodological) 37, 1–15 (1975)",
+      "note": "Foundational introduction of the Poisson–Dirichlet distribution. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Logarithmic Combinatorial Structures: A Probabilistic Approach",
+      "authors": [
+        {
+          "name": "Richard Arratia"
+        },
+        {
+          "name": "A. D. Barbour"
+        },
+        {
+          "name": "Simon Tavaré"
+        }
+      ],
+      "type": "book",
+      "relationship": "background",
+      "id": "https://doi.org/10.4171/000",
+      "location": "EMS Monographs in Mathematics, European Mathematical Society, Zürich (2003)",
+      "note": "Background on Poisson cycle counts, Poisson–Dirichlet limits, and total variation comparisons for random permutations. No theorem from this monograph is assumed."
+    },
+    {
+      "title": "Relation between Feynman Cycles and Off-Diagonal Long-Range Order",
+      "authors": [
+        {
+          "name": "Daniel Ueltschi"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.97.170601",
+      "location": "Physical Review Letters 97, 170601 (2006)",
+      "note": "Physical connection between macroscopic Feynman cycles and Bose–Einstein condensation. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Spatial Random Permutations and Infinite Cycles",
+      "authors": [
+        {
+          "name": "Volker Betz"
+        },
+        {
+          "name": "Daniel Ueltschi"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00220-008-0584-4",
+      "location": "Communications in Mathematical Physics 285, 469–501 (2009)",
+      "note": "Spatial random permutation models motivated by interacting Bose gases. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Spatial random permutations and Poisson–Dirichlet law of cycle lengths",
+      "authors": [
+        {
+          "name": "Volker Betz"
+        },
+        {
+          "name": "Daniel Ueltschi"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1214/EJP.v16-901",
+      "location": "Electronic Journal of Probability 16, no. 41, 1173–1192 (2011)",
+      "note": "Poisson–Dirichlet cycle-length statistics for spatial random permutations. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Lattice permutations and Poisson–Dirichlet distribution of cycle lengths",
+      "authors": [
+        {
+          "name": "Stefan Grosskinsky"
+        },
+        {
+          "name": "Adriano A. Lovisolo"
+        },
+        {
+          "name": "Daniel Ueltschi"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s10955-012-0450-9",
+      "location": "Journal of Statistical Physics 146, 1105–1121 (2012)",
+      "note": "Numerical and analytical study of lattice permutations and Poisson–Dirichlet statistics. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Compositions of random transpositions",
+      "authors": [
+        {
+          "name": "Oded Schramm"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF02785366",
+      "location": "Israel Journal of Mathematics 147, 221–243 (2005)",
+      "note": "Emergence of Poisson–Dirichlet cycle lengths in random transposition dynamics. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Boson localization and the superfluid-insulator transition",
+      "authors": [
+        {
+          "name": "Matthew P. A. Fisher"
+        },
+        {
+          "name": "Peter B. Weichman"
+        },
+        {
+          "name": "G. Grinstein"
+        },
+        {
+          "name": "Daniel S. Fisher"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.40.546",
+      "location": "Physical Review B 40, 546–570 (1989)",
+      "note": "Foundational formulation of the lattice Bose–Hubbard model. No theorem from this paper is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/cubic-bose-hubbard-bec-lean/tree/7a1e0cbc6633c42036516b65c4211b0ca1f0aad2",
+      "relationship": "adapts",
+      "note": "Upstream Apache-2.0 companion formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25576090) of canonical Bose–Einstein condensation, superfluid stiffness, and optical Drude weight in the 3D Bose–Hubbard model. Five BH/ modules (Model, Equilibrium, TwoTime, KineticControl, Sectors) match the upstream library verbatim; BH/ChoicesOfPaths.lean and BH/PathTrace.lean retain the path-integral and resampling infrastructure; and BH/{Compression,Insertion,Line,Packets,SmallBox,Stopping}.lean extract finite-volume walk, insertion, and local-density lemmas. All 352 Gas/ modules, Challenge.lean, and Solution.lean are new."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "60C05",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, verification scripts, and documentation.",
+        "prompting_notes": "The author specified the microscopic three-dimensional soft-core Bose–Hubbard named permutation model, the diffusive total-variation and joint Poisson–PD(1) targets, the mesoscopic fixed-tag and PD(1) targets, and the verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All 22 comparison targets listed in comparator.json (in Solution.lean) and their complete 366-module proof dependency closure (Solution.lean, 13 BH/ modules, and 352 Gas/ modules) are proved without importing Challenge.lean. The only sorry occurrences in the repository are the 22 statement slots of Challenge.lean.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Dilute.named_probability",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.two_names",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.diffusion_examples",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.B13",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.stick_partition",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.short_long",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.distance_from_uniform",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.deleting_names",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.induced_uniform",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.below_diffusion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.canonical_trace",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.ideal_cycles",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.zero_temperature",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.diffusion_cycles",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.K10",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.K11_pair",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.K11_ranked",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.K12",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.K12_pair",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.power_example",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.finite_gap",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Dilute.thermal_diffusion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Torus side length is parameterized by side L = (L : ℝ) + 3 ≥ 3 so that +1 ≠ -1 in ZMod (L+3) and each site has six distinct nearest neighbors (bonds x y ∈ {0, 1} with zero diagonal). Hopping is fixed to t = 1 and H includes the diagonal shift 6N (making the kinetic Laplacian nonnegative), which—like any chemical-potential term -μN at fixed N—cancels in law L N g β; ordered configurations Config L N = Fin N → Site L allow repeated sites and contact X counts unordered colliding pairs ∑_{i<j} 1_{X_i = X_j}. Although law uses totalized real division (0/0 = 0 outside the physical hypotheses), Dilute.named_probability proves 0 < totalMass, 0 ≤ law, ∑ law = 1, and conjugacy invariance for all L, N ∈ ℕ, g ≥ 0, β > 0 (including the vacuum case N = 0 where S_0 has cardinality 1), while Dilute.canonical_trace holds for all L, N ∈ ℕ and all real g, β. Total variation tv is half the ℓ¹ distance, whereas productGap b = ⨆ k, ∑' m, countGap b k m is twice the supremal total variation D_b = sup_k d_TV(Q_{b,k}, Q_{∞,k}) (so the limiting distance to uniform is productGap b / 2). Although theta u uses totalized tsum (returning 0 for u ≤ 0) and intensityAt b 0 = 0, means b k evaluates only at lengthOf i = i + 1 ≥ 1 and t > 0 (where Modes.heat_sum proves genuine summability), and productGap / extraMean summability and boundedness are proved for all valid b ∈ (0, ∞] (Dilute.short_long, Dilute.distance_from_uniform, Dilute.finite_gap). Similarly, pack falls back to 0 outside ℓ¹ and pd uses Mathlib's totalized limUnder, while Dilute.stick_partition explicitly proves sortMass M i = ranked M i for every finite multiset M, pointwise ℓ¹-norm convergence Tendsto (fun k => gem k u) atTop (𝓝 (pd u)) for every u ∈ [0,1]^ℕ, nonnegativity and antitonicity everywhere, and ‖pd u‖ = 1 almost surely under uniforms; PDmean integrates bounded continuous functions on the probability space uniforms where every BoundedContinuousFunction is integrable. At T = 0, lawAt L N g 0 uses limUnder over β → ∞, while Dilute.zero_temperature proves genuine convergence Tendsto (fun β => law L N g β) atTop (𝓝 (equally N)) and lawAt L N g 0 = equally N for all L, N ∈ ℕ and g ≥ 0. In DiffusiveAt and Dilute.thermal_diffusion, eventual nonnegativity T n ≥ 0 implies c ≥ 0 whenever T n * (side (L n))² → c, with c = 0 mapped to none (b = ∞) and c > 0 to some c⁻¹. Edge cases in universal quantifiers: Dilute.two_names requires distinct i ≠ j in Fin N (forcing N ≥ 2); Dilute.InWindow requires 0 < ρ (forcing N ≥ 1); Dilute.K10, Dilute.K11_pair, Dilute.K12, and Dilute.K12_pair do not require N → ∞ (or even L → ∞ when g → 0 drives h → ∞), so quantifiers over injections Fin k ↪ Fin N when k > N or over distinct pairs i ≠ j when N = 1 hold vacuously, whereas Dilute.K11_ranked explicitly assumes Tendsto N atTop atTop and Diffusive / DiffusiveAt assume both L → ∞ and N → ∞; for k = 0, Fin 0 ↪ Fin N is unique and S_0 is trivial so tv = 0. All results concern the canonical permutation marginal p_g on S_N; no claim is made regarding total variation convergence of the full position/path Gibbs measure, all-N uniformity throughout the mesoscopic subdiffusive window, a fixed-positive-temperature/fixed-density/fixed-coupling thermodynamic limit, or separate condensation/response statements (treated in cubic-bose-hubbard-bec-lean). The finite-box thresholds H, c in Dilute.K12 and Dilute.K12_pair are existential rather than numerically evaluated. The deterministic rational finite checks in scripts/examples.py lie outside comparator.json."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified on a Linux x86-64 host on 2026-12-26 UTC via VERIFY_JOBS=4 scripts/verify.sh (single clean build of Challenge plus Solution and all 365 imported BH/ and Gas/ modules, full local declaration, axiom, independent restatement, and exact rational checks) followed by scripts/compare.sh (Lake Comparator inside bubblewrap with both Lean's default kernel and con-ron --jobs=2 --verified accepting 67,941 declarations). Subsequent standalone packaging edited only comments in 8 Lean files (Challenge.lean, Solution.lean, BH/KineticControl.lean, BH/Packets.lean, BH/SmallBox.lean, BH/Stopping.lean, Gas/PDsupport.lean, Gas/ThermalLimit.lean)—leaving 100% of non-comment Lean code byte-for-byte identical (comment-stripped Code SHA-256 unchanged)—simplified the shell wrappers, and updated release metadata and English documentation. These checks constitute a local self-assessment rather than independent peer review. See docs/Verification.md for full records."
+  },
+  "alignment": {
+    "targets": [
+      "Dilute.named_probability",
+      "Dilute.two_names",
+      "Dilute.diffusion_examples",
+      "Dilute.B13",
+      "Dilute.stick_partition",
+      "Dilute.short_long",
+      "Dilute.distance_from_uniform",
+      "Dilute.deleting_names",
+      "Dilute.induced_uniform",
+      "Dilute.below_diffusion",
+      "Dilute.canonical_trace",
+      "Dilute.ideal_cycles",
+      "Dilute.zero_temperature",
+      "Dilute.diffusion_cycles",
+      "Dilute.K10",
+      "Dilute.K11_pair",
+      "Dilute.K11_ranked",
+      "Dilute.K12",
+      "Dilute.K12_pair",
+      "Dilute.power_example",
+      "Dilute.finite_gap",
+      "Dilute.thermal_diffusion"
+    ]
+  }
+}

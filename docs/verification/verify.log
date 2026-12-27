@@ -1,0 +1,502 @@
+2026-12-26T09:03:32Z
+Project snapshot 1866110 bytes, 369 Lean files. Longest (2747, 'BH/Sectors.lean').
+Challenge 290 lines, 13858 bytes, 65 model declarations, 22 targets.
+Solution import closure 366 modules. No solution holes or forbidden tokens.
+Input manifest SHA-256 e9677768d29348c71211131610e56896026837deaa3807edf31f4f2a7851baf3
+Palomar metadata, source requirements and submitted comparator configuration accepted.
+One thread per worker, PYTHONHASHSEED=0, audit jobs 4
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+All targets up-to-date (18249 jobs).
+Previous build preserved separately. Rebuilding the project from source.
+== lake --no-cache --no-ansi build Challenge Solution ==
+⚠ [18249/18254] Built Challenge (2.9s)
+warning: Challenge.lean:181:8: declaration uses `sorry`
+warning: Challenge.lean:185:8: declaration uses `sorry`
+warning: Challenge.lean:189:8: declaration uses `sorry`
+warning: Challenge.lean:194:8: declaration uses `sorry`
+warning: Challenge.lean:198:8: declaration uses `sorry`
+warning: Challenge.lean:205:8: declaration uses `sorry`
+warning: Challenge.lean:211:8: declaration uses `sorry`
+warning: Challenge.lean:215:8: declaration uses `sorry`
+warning: Challenge.lean:217:8: declaration uses `sorry`
+warning: Challenge.lean:219:8: declaration uses `sorry`
+warning: Challenge.lean:223:8: declaration uses `sorry`
+warning: Challenge.lean:228:8: declaration uses `sorry`
+warning: Challenge.lean:232:8: declaration uses `sorry`
+warning: Challenge.lean:235:8: declaration uses `sorry`
+warning: Challenge.lean:243:8: declaration uses `sorry`
+warning: Challenge.lean:248:8: declaration uses `sorry`
+warning: Challenge.lean:252:8: declaration uses `sorry`
+warning: Challenge.lean:258:8: declaration uses `sorry`
+warning: Challenge.lean:263:8: declaration uses `sorry`
+warning: Challenge.lean:269:8: declaration uses `sorry`
+warning: Challenge.lean:274:8: declaration uses `sorry`
+warning: Challenge.lean:280:8: declaration uses `sorry`
+✔ [18252/18272] Built Gas.Model (2.0s)
+✔ [18254/18272] Built BH.Model (2.3s)
+✔ [18256/18272] Built BH.Equilibrium (15s)
+✔ [18258/18272] Built BH.TwoTime (16s)
+✔ [18260/18272] Built BH.KineticControl (17s)
+✔ [18262/18272] Built BH.Sectors (17s)
+✔ [18264/18272] Built Gas.Fourier (2.4s)
+✔ [18266/18272] Built Gas.Frequency (3.4s)
+✔ [18268/18272] Built Gas.Theta (2.3s)
+✔ [18270/18284] Built Gas.Continuum (2.1s)
+✔ [18272/18284] Built BH.ChoicesOfPaths (2.8s)
+✔ [18274/18284] Built BH.PathTrace (6.2s)
+✔ [18276/18284] Built Gas.Replace (2.2s)
+✔ [18277/18284] Built Gas.Green (3.6s)
+✔ [18280/18284] Built Gas.Bridge (2.2s)
+✔ [18282/18284] Built Gas.Switch (2.2s)
+✔ [18284/18294] Built BH.Compression (2.4s)
+✔ [18286/18296] Built Gas.Canonical (2.5s)
+✔ [18288/18296] Built Gas.Energy (2.4s)
+✔ [18289/18302] Built Gas.Labels (2.0s)
+✔ [18292/18302] Built Gas.Form (2.5s)
+✔ [18293/18302] Built Gas.Drop (1.0s)
+✔ [18294/18304] Built Gas.Restrict (2.2s)
+✔ [18298/18310] Built Gas.Equilibrium (2.3s)
+✔ [18300/18310] Built Gas.Regime (2.6s)
+✔ [18301/18312] Built Gas.Sandwich (2.2s)
+✔ [18304/18320] Built BH.Insertion (2.2s)
+✔ [18306/18320] Built Gas.Whole (2.1s)
+✔ [18308/18322] Built Gas.Vacuum (2.1s)
+✔ [18310/18322] Built Gas.Cost (2.2s)
+✔ [18311/18322] Built Gas.Width (2.3s)
+✔ [18314/18334] Built BH.Line (7.5s)
+✔ [18316/18334] Built Gas.TwoHalves (2.4s)
+✔ [18317/18336] Built Gas.Removal (2.7s)
+✔ [18320/18336] Built Gas.Positions (2.4s)
+✔ [18321/18352] Built Gas.Polar (2.2s)
+✔ [18324/18352] Built Gas.Heat (2.3s)
+✔ [18325/18352] Built Gas.Clock (2.4s)
+✔ [18326/18354] Built Gas.Midpoint (2.2s)
+✔ [18330/18354] Built Gas.Diffusion (2.3s)
+✔ [18331/18354] Built Gas.Marginal (2.2s)
+✔ [18334/18376] Built Gas.Loop (2.1s)
+✔ [18336/18376] Built Gas.Span (2.4s)
+✔ [18337/18376] Built Gas.Exposure (1.9s)
+✔ [18340/18384] Built Gas.Exchange (2.1s)
+✔ [18342/18384] Built Gas.Levy (2.2s)
+✔ [18343/18384] Built Gas.Local (2.1s)
+✔ [18346/18384] Built Gas.Join (2.0s)
+✔ [18347/18404] Built Gas.Pay (2.0s)
+✔ [18350/18404] Built Gas.Moment (2.2s)
+✔ [18352/18404] Built Gas.Cut (2.3s)
+✔ [18354/18404] Built Gas.Meter (2.5s)
+✔ [18356/18404] Built Gas.Overlap (2.1s)
+✔ [18358/18404] Built Gas.Spill (2.1s)
+✔ [18360/18404] Built Gas.Integrated (2.6s)
+✔ [18362/18404] Built Gas.AtCut (2.1s)
+✔ [18363/18404] Built Gas.Drain (2.2s)
+✔ [18366/18404] Built Gas.Overrun (2.1s)
+✔ [18368/18404] Built Gas.Control (2.1s)
+✔ [18370/18404] Built Gas.Panel (2.1s)
+✔ [18372/18404] Built Gas.Floor (2.1s)
+✔ [18374/18404] Built Gas.Clip (2.5s)
+✔ [18376/18414] Built Gas.Omit (2.1s)
+✔ [18378/18414] Built Gas.Stable (2.2s)
+✔ [18380/18416] Built Gas.Variation (2.4s)
+✔ [18382/18420] Built Gas.Potential (2.2s)
+✔ [18384/18420] Built Gas.Pinned (2.2s)
+✔ [18386/18420] Built Gas.Gradient (2.0s)
+✔ [18388/18426] Built Gas.Remainder (2.3s)
+✔ [18390/18426] Built Gas.Collect (2.1s)
+✔ [18391/18426] Built Gas.Class (1.8s)
+✔ [18394/18426] Built Gas.Scatter (2.1s)
+✔ [18396/18430] Built Gas.Star (2.2s)
+✔ [18398/18434] Built Gas.Quadratic (2.1s)
+✔ [18400/18434] Built Gas.Jastrow (4.9s)
+✔ [18401/18434] Built Gas.Directions (2.1s)
+✔ [18402/18434] Built Gas.Fibres (1.0s)
+✔ [18405/18440] Built Gas.Small (2.9s)
+✔ [18408/18440] Built Gas.Aligned (2.1s)
+✔ [18410/18440] Built Gas.Coupling (2.2s)
+✔ [18412/18440] Built Gas.Moves (2.0s)
+✔ [18414/18440] Built Gas.Trial (2.6s)
+✔ [18416/18456] Built Gas.Regular (1.0s)
+✔ [18418/18456] Built Gas.Expand (2.1s)
+✔ [18420/18456] Built Gas.Smoothing (2.1s)
+✔ [18422/18470] Built Gas.Ground (2.2s)
+✔ [18424/18470] Built Gas.Errors (4.7s)
+✔ [18425/18482] Built Gas.Leading (2.2s)
+✔ [18428/18482] Built Gas.Swing (2.4s)
+✔ [18430/18482] Built Gas.Variational (2.7s)
+✔ [18432/18482] Built Gas.SwingMat (2.1s)
+✔ [18434/18482] Built Gas.Ensemble (2.1s)
+✔ [18435/18482] Built Gas.Tuning (2.4s)
+✔ [18438/18482] Built Gas.Blocks (2.3s)
+✔ [18440/18482] Built Gas.EdgeTest (3.0s)
+✔ [18442/18482] Built Gas.Attenuate (2.3s)
+✔ [18444/18482] Built Gas.Displace (2.4s)
+✔ [18446/18482] Built Gas.Cold (2.1s)
+✔ [18448/18482] Built Gas.Pressure (2.8s)
+✔ [18450/18482] Built Gas.Depletion (2.8s)
+✔ [18452/18482] Built Gas.Box (2.0s)
+✔ [18454/18482] Built Gas.Bath (2.0s)
+✔ [18455/18482] Built Gas.ThermalBox (2.1s)
+✔ [18458/18482] Built Gas.Invariant (2.2s)
+✔ [18460/18530] Built Gas.SplitGen (2.1s)
+✔ [18462/18530] Built Gas.Ratio (2.2s)
+✔ [18464/18530] Built Gas.TagPositions (1.0s)
+✔ [18466/18530] Built Gas.Mixed (2.4s)
+✔ [18467/18548] Built Gas.EnsembleTrace (1.0s)
+✔ [18470/18548] Built Gas.Compare (2.3s)
+✔ [18472/18548] Built Gas.Shapes (2.0s)
+✔ [18474/18548] Built Gas.Entropy (2.5s)
+✔ [18476/18548] Built Gas.Weights (2.1s)
+✔ [18478/18548] Built Gas.Condensed (2.1s)
+✔ [18480/18548] Built Gas.ClassMean (2.0s)
+✔ [18482/18548] Built Gas.Specified (2.0s)
+✔ [18484/18548] Built Gas.CycleLen (1.0s)
+✔ [18486/18548] Built Gas.Orbit (2.1s)
+✔ [18487/18586] Built Gas.Oscillation (2.2s)
+✔ [18490/18586] Built Gas.Census (1.0s)
+✔ [18492/18586] Built Gas.Projection (2.3s)
+✔ [18493/18586] Built Gas.Flat (2.3s)
+✔ [18496/18586] Built Gas.Coalesce (1.0s)
+✔ [18497/18586] Built Gas.Marked (2.1s)
+✔ [18500/18586] Built Gas.Basis (2.1s)
+✔ [18502/18586] Built Gas.Smooth (1.0s)
+✔ [18504/18586] Built Gas.Projector (2.3s)
+✔ [18506/18586] Built Gas.SizeBias (2.1s)
+✔ [18508/18590] Built Gas.Multiplier (2.3s)
+✔ [18510/18590] Built Gas.Bank (1.9s)
+✔ [18512/18590] Built Gas.Correlator (2.2s)
+✔ [18514/18590] Built Gas.Draws (2.1s)
+✔ [18516/18590] Built Gas.Debt (2.0s)
+✔ [18518/18590] Built Gas.Selection (2.2s)
+✔ [18520/18610] Built Gas.Bins (2.2s)
+✔ [18522/18614] Built Gas.LongMean (2.1s)
+✔ [18524/18614] Built Gas.Rank (1.0s)
+✔ [18525/18614] Built Gas.SymTrace (2.0s)
+✔ [18528/18614] Built Gas.Accumulate (2.2s)
+✔ [18530/18614] Built Gas.Masses (2.1s)
+✔ [18531/18614] Built Gas.Tangent (2.1s)
+✔ [18534/18614] Built Gas.Target (2.1s)
+✔ [18536/18614] Built Gas.Sticks (2.2s)
+✔ [18537/18614] Built Gas.Slopes (2.1s)
+✔ [18540/18624] Built Gas.Lift (2.1s)
+✔ [18542/18624] Built Gas.PD (2.5s)
+✔ [18543/18630] Built Gas.Residual (2.1s)
+✔ [18546/18630] Built Gas.FirstStick (2.3s)
+✔ [18547/18630] Built Gas.ResidualBound (2.4s)
+✔ [18550/18630] Built Gas.StickError (2.3s)
+✔ [18551/18642] Built Gas.EndCost (2.2s)
+✔ [18554/18642] Built Gas.UniformPD (2.3s)
+✔ [18555/18642] Built Gas.Average (2.0s)
+✔ [18556/18642] Built Gas.Endpoints (2.1s)
+✔ [18560/18644] Built Gas.AllCharges (2.0s)
+✔ [18562/18644] Built Gas.Pinning (2.3s)
+✔ [18564/18644] Built Gas.ShortTag (2.1s)
+✔ [18565/18644] Built Gas.MeshBound (1.9s)
+✔ [18568/18656] Built Gas.OneMode (2.3s)
+✔ [18570/18662] Built Gas.Limit (2.4s)
+✔ [18572/18662] Built Gas.FirstHit (2.1s)
+✔ [18573/18662] Built Gas.Window (2.4s)
+✔ [18576/18662] Built Gas.Pair (2.3s)
+✔ [18578/18662] Built Gas.Deletion (2.0s)
+✔ [18579/18672] Built Gas.CrossModes (2.5s)
+✔ [18582/18672] Built Gas.Spectrum (2.2s)
+✔ [18584/18672] Built Gas.TinyBox (2.4s)
+✔ [18586/18672] Built Gas.Reconstruct (2.3s)
+✔ [18588/18672] Built Gas.WinterBound (2.3s)
+✔ [18590/18672] Built Gas.ModeTail (2.2s)
+✔ [18592/18672] Built Gas.Closed (1.0s)
+✔ [18594/18672] Built Gas.ColdLimit (2.3s)
+✔ [18596/18672] Built Gas.UniformShort (1.0s)
+✔ [18598/18672] Built Gas.Concatenate (2.2s)
+✔ [18600/18672] Built Gas.FreeCycles (1.9s)
+✔ [18602/18676] Built Gas.Extract (1.9s)
+✔ [18604/18684] Built Gas.CountBag (2.1s)
+✔ [18606/18684] Built BH.Packets (6.6s)
+✔ [18608/18684] Built Gas.Run (1.0s)
+✔ [18610/18684] Built BH.Stopping (3.7s)
+✔ [18612/18698] Built BH.SmallBox (5.6s)
+✔ [18614/18698] Built Gas.Factorial (2.1s)
+✔ [18616/18698] Built Gas.Bulk (2.1s)
+✔ [18618/18698] Built Gas.Inversion (2.1s)
+✔ [18620/18698] Built Gas.BulkEnergy (2.3s)
+✔ [18621/18698] Built Gas.BulkQuad (2.2s)
+✔ [18624/18698] Built Gas.Poisson (2.1s)
+✔ [18626/18698] Built Gas.BulkCosts (2.5s)
+✔ [18627/18698] Built Gas.BulkStep (2.5s)
+✔ [18630/18698] Built Gas.Joint (1.0s)
+✔ [18632/18698] Built Gas.BulkInsert (2.3s)
+✔ [18634/18698] Built Gas.CountLimit (1.9s)
+✔ [18636/18698] Built Gas.BulkDensity (2.7s)
+✔ [18638/18698] Built Gas.UniformJoint (1.9s)
+✔ [18639/18698] Built Gas.ShortTest (1.0s)
+✔ [18642/18698] Built Gas.RateTools (2.4s)
+✔ [18644/18698] Built Gas.Reweight (1.9s)
+✔ [18645/18698] Built Gas.Expense (1.0s)
+✔ [18648/18698] Built Gas.Spatial (2.4s)
+✔ [18650/18698] Built Gas.ProductGap (2.2s)
+✔ [18651/18698] Built Gas.WeightedDebt (1.9s)
+✔ [18652/18698] Built Gas.UniformBound (1.9s)
+✔ [18653/18698] Built Gas.B13 (1.9s)
+✔ [18658/18698] Built Gas.CellLine (2.4s)
+✔ [18660/18698] Built Gas.FiniteChange (1.0s)
+✔ [18661/18698] Built Gas.UniformGap (2.0s)
+✔ [18664/18700] Built Gas.TagMix (2.0s)
+✔ [18666/18700] Built Gas.JointAtom (1.9s)
+✔ [18667/18700] Built Gas.Winter (2.1s)
+✔ [18669/18700] Built Gas.SwapNorm (2.2s)
+✔ [18672/18700] Built Gas.SegmentDrop (2.1s)
+✔ [18674/18700] Built Gas.Portmanteau (1.0s)
+✔ [18675/18700] Built Gas.JointMeasure (2.3s)
+✔ [18678/18702] Built Gas.ZeroTemp (1.0s)
+✔ [18680/18702] Built Gas.Truncated (2.1s)
+✔ [18682/18702] Built Gas.SubsetWeight (2.1s)
+✔ [18684/18702] Built Gas.F1 (2.6s)
+✔ [18686/18702] Built Gas.PDsupport (2.4s)
+✔ [18688/18710] Built Gas.WindowData (1.0s)
+✔ [18690/18710] Built Gas.CapPowers (2.5s)
+✔ [18692/18718] Built Gas.HeatPacket (2.4s)
+✔ [18694/18718] Built Gas.CapSlope (2.0s)
+✔ [18695/18718] Built Gas.SwapScale (2.5s)
+✔ [18698/18728] Built Gas.HeatLaplacian (2.4s)
+✔ [18700/18728] Built Gas.RateFloor (2.3s)
+✔ [18702/18732] Built Gas.Growing (2.1s)
+✔ [18704/18744] Built Gas.HeatPrice (2.2s)
+✔ [18706/18744] Built Gas.RateLoss (2.7s)
+✔ [18708/18744] Built Gas.TagWindow (2.2s)
+✔ [18709/18744] Built Gas.HeatDemand (2.3s)
+✔ [18712/18746] Built Gas.BulkRemoval (2.3s)
+✔ [18714/18746] Built Gas.BulkRate (2.4s)
+✔ [18716/18746] Built Gas.Narrow (2.2s)
+✔ [18717/18746] Built Gas.Layers (2.3s)
+✔ [18719/18776] Built Gas.DemandSize (2.7s)
+✔ [18722/18782] Built Gas.LocalRows (1.0s)
+✔ [18724/18788] Built Gas.HeatTilt (2.4s)
+✔ [18726/18792] Built Gas.BulkLower (2.3s)
+✔ [18728/18792] Built Gas.HeatDecay (2.7s)
+✔ [18730/18792] Built Gas.Soft (2.3s)
+✔ [18732/18792] Built Gas.Halo (2.3s)
+✔ [18733/18792] Built Gas.SoftTail (2.7s)
+✔ [18734/18804] Built Gas.SoftTags (2.2s)
+✔ [18738/18804] Built Gas.SoftMoment (2.2s)
+✔ [18739/18804] Built Gas.SoftForms (2.2s)
+✔ [18742/18804] Built Gas.SoftEstimate (2.2s)
+✔ [18744/18804] Built Gas.SoftSlab (2.4s)
+✔ [18746/18804] Built Gas.MarkedCut (2.1s)
+✔ [18748/18804] Built Gas.WindowFilms (2.1s)
+✔ [18750/18806] Built Gas.PathProduct (2.0s)
+✔ [18752/18806] Built Gas.Wing (2.3s)
+✔ [18754/18806] Built Gas.Padding (2.4s)
+✔ [18756/18810] Built Gas.WingBound (2.4s)
+✔ [18758/18820] Built Gas.Trials (2.1s)
+✔ [18760/18820] Built Gas.TrialTail (2.2s)
+✔ [18762/18820] Built Gas.Offset (1.9s)
+✔ [18763/18820] Built Gas.Repulsive (2.2s)
+✔ [18764/18820] Built Gas.Clearance (2.1s)
+✔ [18765/18820] Built Gas.Typical (2.1s)
+✔ [18766/18820] Built Gas.DetRows (2.3s)
+✔ [18772/18836] Built Gas.PartialZ (2.1s)
+✔ [18773/18836] Built Gas.WeakGas (2.2s)
+✔ [18774/18836] Built Gas.Face (2.1s)
+✔ [18775/18836] Built Gas.DetLoss (2.2s)
+✔ [18780/18836] Built Gas.PathStat (2.1s)
+✔ [18782/18836] Built Gas.ZRows (2.2s)
+✔ [18783/18836] Built Gas.ProbeBall (2.6s)
+✔ [18784/18836] Built Gas.DetPool (2.1s)
+✔ [18788/18836] Built Gas.PathDeviations (2.2s)
+✔ [18790/18836] Built Gas.ZTelescope (2.0s)
+✔ [18791/18836] Built Gas.Abundance (1.9s)
+✔ [18792/18840] Built Gas.DetAverage (2.1s)
+✔ [18796/18840] Built Gas.WingTime (2.3s)
+✔ [18798/18840] Built Gas.MarkLaw (2.3s)
+✔ [18799/18846] Built Gas.DetTilt (2.2s)
+✔ [18802/18846] Built Gas.TipTest (2.3s)
+✔ [18804/18846] Built Gas.WingGrid (2.5s)
+✔ [18805/18852] Built Gas.DetBarrier (2.1s)
+✔ [18806/18852] Built Gas.DetLaw (2.1s)
+✔ [18807/18852] Built Gas.RankOne (2.1s)
+✔ [18812/18852] Built Gas.TipUpper (2.2s)
+✔ [18814/18852] Built Gas.WingRead (2.3s)
+✔ [18815/18854] Built Gas.DetEnergy (2.2s)
+✔ [18818/18854] Built Gas.MarkMoment (2.0s)
+✔ [18820/18858] Built Gas.Packing (2.2s)
+✔ [18822/18858] Built Gas.CubicResistance (2.2s)
+✔ [18823/18864] Built Gas.DetResistance (2.2s)
+✔ [18826/18864] Built Gas.Coins (2.1s)
+✔ [18827/18864] Built Gas.PackingHeat (2.3s)
+✔ [18828/18864] Built Gas.BallNet (2.2s)
+✔ [18830/18864] Built Gas.Screen (2.6s)
+✔ [18834/18864] Built Gas.TimeTest (2.3s)
+✔ [18835/18896] Built Gas.DetBound (1.0s)
+✔ [18838/18896] Built Gas.Thick (2.1s)
+✔ [18839/18896] Built Gas.Spacing (2.0s)
+✔ [18841/18896] Built Gas.ScreenPrice (2.3s)
+✔ [18844/18896] Built Gas.Departure (2.1s)
+✔ [18845/18896] Built Gas.DetMax (2.2s)
+✔ [18848/18896] Built Gas.Crowding (2.2s)
+✔ [18849/18896] Built Gas.PriceSum (2.1s)
+✔ [18852/18896] Built Gas.MotionTest (2.5s)
+✔ [18853/18896] Built Gas.DetTail (1.0s)
+✔ [18856/18896] Built Gas.Decongest (2.1s)
+✔ [18858/18904] Built Gas.Channels (2.4s)
+✔ [18860/18904] Built Gas.CloudCost (2.2s)
+✔ [18862/18904] Built Gas.Cells (2.1s)
+✔ [18864/18910] Built Gas.Excursion (2.0s)
+✔ [18866/18910] Built Gas.Quiet (2.1s)
+✔ [18868/18910] Built Gas.CellScale (2.0s)
+✔ [18869/18910] Built Gas.ExcursionSplit (1.9s)
+✔ [18871/18924] Built Gas.RootTags (2.0s)
+✔ [18874/18924] Built Gas.Ray (2.2s)
+✔ [18876/18924] Built Gas.Peak (2.3s)
+✔ [18877/18924] Built Gas.RootLaw (2.1s)
+✔ [18880/18936] Built Gas.ChannelEnergy (2.2s)
+✔ [18882/18936] Built Gas.RayLower (4.0s)
+✔ [18884/18936] Built Gas.DoubleRoute (2.3s)
+✔ [18886/18976] Built Gas.ChannelBound (2.2s)
+✔ [18888/18978] Built Gas.Brush (2.1s)
+✔ [18890/18978] Built Gas.DoublePeak (1.9s)
+✔ [18892/18978] Built Gas.PeakBound (2.3s)
+✔ [18894/18978] Built Gas.Select (2.0s)
+✔ [18897/18985] Built Gas.PoissonOverlap (2.3s)
+✔ [18899/18985] Built Gas.MarkWings (2.1s)
+✔ [18901/18985] Built Gas.Rewire (2.1s)
+✔ [18903/18985] Built Gas.RewireSelect (1.0s)
+✔ [18905/18985] Built Gas.Resample (2.1s)
+✔ [18907/18985] Built Gas.Balance (1.0s)
+✔ [18909/18985] Built Gas.RewireFlow (2.4s)
+✔ [18911/18985] Built Gas.Transport (2.1s)
+✔ [18913/18985] Built Gas.CommonFace (2.5s)
+✔ [18915/18985] Built Gas.Sew (1.0s)
+✔ [18917/18985] Built Gas.Paint (2.3s)
+✔ [18918/18985] Built Gas.Useful (2.3s)
+✔ [18921/18985] Built Gas.PaintSymmetry (2.1s)
+✔ [18923/18985] Built Gas.PaintCapacity (2.3s)
+✔ [18925/18985] Built Gas.Reserve (2.3s)
+✔ [18927/18985] Built Gas.SampleTags (2.1s)
+✔ [18929/18985] Built Gas.SampleBias (2.0s)
+✔ [18931/18985] Built Gas.ReadMarks (2.0s)
+✔ [18933/18985] Built Gas.CommonMarks (2.2s)
+✔ [18935/18985] Built Gas.MarksCover (1.0s)
+✔ [18937/18985] Built Gas.Draw (2.1s)
+✔ [18938/18985] Built Gas.RouteScale (2.2s)
+✔ [18941/18985] Built Gas.Deficit (2.2s)
+✔ [18943/18985] Built Gas.ExcursionMean (2.1s)
+✔ [18945/18985] Built Gas.RouteMean (2.1s)
+✔ [18947/18985] Built Gas.LongTags (2.2s)
+✔ [18949/18985] Built Gas.UniformScale (2.1s)
+✔ [18951/18985] Built Gas.Temperature (1.0s)
+✔ [18953/18985] Built Gas.K10 (1.0s)
+✔ [18955/18985] Built Gas.ThermalRun (2.2s)
+✔ [18956/18985] Built Gas.SampleCycles (2.1s)
+✔ [18959/18985] Built Gas.ThermalLimit (2.2s)
+✔ [18960/18985] Built Gas.SamplePair (7.7s)
+✔ [18963/18985] Built Gas.Shares (2.1s)
+✔ [18965/18985] Built Gas.ShareVariance (2.3s)
+✔ [18967/18985] Built Gas.CompareSorted (1.0s)
+✔ [18969/18985] Built Gas.SampleDust (2.1s)
+✔ [18971/18985] Built Gas.SampleDistance (2.3s)
+✔ [18973/18985] Built Gas.SampleTest (2.1s)
+✔ [18975/18985] Built Gas.K11 (2.6s)
+✔ [18977/18985] Built Gas.PowerBox (2.1s)
+✔ [18979/18985] Built Gas.RegularCycles (12s)
+✔ [18981/18985] Built Gas.Boson (1.0s)
+✔ [18983/18985] Built Solution (2.2s)
+Build completed successfully (18985 jobs).
+Project build 914.08 s.
+== public proofs (1.87 s) ==
+'Dilute.named_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.two_names' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.diffusion_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.B13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.stick_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.short_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.distance_from_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.deleting_names' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.induced_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.below_diffusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.canonical_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.ideal_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.zero_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.diffusion_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.K10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.K11_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.K11_ranked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.K12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.K12_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.power_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.finite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilute.thermal_diffusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+== application to independent restatements (3.11 s) ==
+'Restated.named_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.two_names' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.diffusion_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.B13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.stick_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.short_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.distance_from_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.deleting_names' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.induced_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.below_diffusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.canonical_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.ideal_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.zero_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.diffusion_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.K10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.K11_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.K11_ranked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.K12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.K12_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.power_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.finite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.thermal_diffusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+== full declaration audit (11.91 s) ==
+Checked module inventory for all 366 solution modules.
+Solution checked all 7247 kernel declarations, including 5868 theorems and 1229 definitions.
+Exact theorem types agree for all 22 statement slots.
+Challenge model checked all 95 kernel declarations, including 14 theorems and 78 definitions.
+All 65 named model declarations agree.
+Local interface diagnostic only. No export or kernel replay.
+comparator.json declarations and dependencies match for 22 targets
+== finite examples (1.74 s) ==
+Deletion n=6, all 46080 permutation/subset pairs, 11 classes. Uniformity, class weights, cycle counts and variance exact.
+Missed sets n=6 S=range(0) colors=(0, 0, 1, 1, 2, 2) orbits=720 identities=720 zero=0 positive=720 fractional=0.
+Missed sets n=6 S=range(4) colors=(0, 0, 1, 1, 2, 2) orbits=180 identities=2880 zero=448 positive=1232 fractional=896.
+Missed sets n=6 S=range(5) colors=(0, 0, 1, 1, 2, 2) orbits=180 identities=5760 zero=1272 positive=1248 fractional=864.
+Missed sets n=6 S=range(6) colors=(0, 0, 1, 1, 2, 2) orbits=90 identities=5760 zero=4320 positive=720 fractional=0.
+Microscopic trace side=3 N=2 g=0 beta=1/2 order=76 P2 in [0.1268482426177816, 0.1268482426177817] (Fourier overlap)
+Microscopic trace side=3 N=2 g=0 beta=9 order=320 P2 in [0.4999999999943614, 0.4999999999943615] (Fourier overlap)
+Microscopic trace side=3 N=2 g=1 beta=1/2 order=76 P2 in [0.1160998447408950, 0.1160998447408951]
+Microscopic trace side=3 N=2 g=1 beta=9 order=320 P2 in [0.4999999999923462, 0.4999999999923463]
+All finite examples passed. No random input.
+Single-pass build, local audits and exact finite checks passed.
+	Command being timed: "python3 -B -u scripts/check.py"
+	User time (seconds): 840.74
+	System time (seconds): 101.29
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 15:33.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8153936
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 89
+	Minor (reclaiming a frame) page faults: 25456755
+	Voluntary context switches: 401841
+	Involuntary context switches: 3336
+	Swaps: 0
+	File system inputs: 32
+	File system outputs: 4482328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+2026-12-26T09:19:05Z

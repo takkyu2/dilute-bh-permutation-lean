@@ -1,0 +1,66 @@
+2026-12-26T09:19:05Z
+Submitted comparator.json SHA-256 69922b3348f1f0235442fe4f39d3b81c19e2dc42ad6b7d1d91860732a02f2bfb
+Checker v4.37.0-rc2 SHA-256 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Lean kernel and /opt/palomar/bin/con-ron --jobs=2 --verified
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Sandbox /opt/palomar/bin/bwrap
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Replayed Challenge
+warning: Challenge.lean:181:8: declaration uses `sorry`
+warning: Challenge.lean:185:8: declaration uses `sorry`
+warning: Challenge.lean:189:8: declaration uses `sorry`
+warning: Challenge.lean:194:8: declaration uses `sorry`
+warning: Challenge.lean:198:8: declaration uses `sorry`
+warning: Challenge.lean:205:8: declaration uses `sorry`
+warning: Challenge.lean:211:8: declaration uses `sorry`
+warning: Challenge.lean:215:8: declaration uses `sorry`
+warning: Challenge.lean:217:8: declaration uses `sorry`
+warning: Challenge.lean:219:8: declaration uses `sorry`
+warning: Challenge.lean:223:8: declaration uses `sorry`
+warning: Challenge.lean:228:8: declaration uses `sorry`
+warning: Challenge.lean:232:8: declaration uses `sorry`
+warning: Challenge.lean:235:8: declaration uses `sorry`
+warning: Challenge.lean:243:8: declaration uses `sorry`
+warning: Challenge.lean:248:8: declaration uses `sorry`
+warning: Challenge.lean:252:8: declaration uses `sorry`
+warning: Challenge.lean:258:8: declaration uses `sorry`
+warning: Challenge.lean:263:8: declaration uses `sorry`
+warning: Challenge.lean:269:8: declaration uses `sorry`
+warning: Challenge.lean:274:8: declaration uses `sorry`
+warning: Challenge.lean:280:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Dilute.named_probability, Dilute.two_names, Dilute.diffusion_examples, Dilute.B13, Dilute.stick_partition, Dilute.short_long, Dilute.distance_from_uniform, Dilute.deleting_names, Dilute.induced_uniform, Dilute.below_diffusion, Dilute.canonical_trace, Dilute.ideal_cycles, Dilute.zero_temperature, Dilute.diffusion_cycles, Dilute.K10, Dilute.K11_pair, Dilute.K11_ranked, Dilute.K12, Dilute.K12_pair, Dilute.power_example, Dilute.finite_gap, Dilute.thermal_diffusion, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18982 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Dilute.named_probability, Dilute.two_names, Dilute.diffusion_examples, Dilute.B13, Dilute.stick_partition, Dilute.short_long, Dilute.distance_from_uniform, Dilute.deleting_names, Dilute.induced_uniform, Dilute.below_diffusion, Dilute.canonical_trace, Dilute.ideal_cycles, Dilute.zero_temperature, Dilute.diffusion_cycles, Dilute.K10, Dilute.K11_pair, Dilute.K11_ranked, Dilute.K12, Dilute.K12_pair, Dilute.power_example, Dilute.finite_gap, Dilute.thermal_diffusion, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 67941 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+	Command being timed: "lake comparator --config /home/kou/work/lean/dilute-bh-permutation-lean/.lake/audit/comparator.h5rTSZcO/config.json"
+	User time (seconds): 19.91
+	System time (seconds): 0.52
+	Percent of CPU this job got: 11%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:00.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1144912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 12247
+	Voluntary context switches: 195994
+	Involuntary context switches: 48
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1567992
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+2026-12-26T09:22:05Z
